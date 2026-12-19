@@ -1,0 +1,921 @@
+{
+ "title": "Матвей строит — серия 1 «Почти такой же бетон»",
+ "duration_sec": 213,
+ "fps": 24,
+ "resolution": "1920x1080",
+ "aspect_ratio": "16:9",
+ "style_prefix": "Semi-realistic 3D animated feature film still, cinematic lighting, detailed skin and fabric textures, realistic proportions, subtle stylization, shallow depth of field, Saint Petersburg, Russia, 2020s",
+ "negative_prompt": "cartoonish, flat colors, extra fingers, deformed hands, distorted face, different face, changing clothes, on-screen text, subtitles, captions, watermark, logo, blurry, low quality",
+ "characters": {
+  "MATVEY": {
+   "name_ru": "Матвей",
+   "anchor": "Matvey, a 30-year-old Russian construction engineer, tall and broad-shouldered, athletic build, short dark-blond hair, short neat stubble, strong jaw, calm confident grey-blue eyes, slight knowing half-smile, upright posture, worn dark-teal work jacket with orange reflective stripes, dark grey work trousers, brown leather work boots, orange hard hat with a small white north-star sticker, carpenter pencil behind right ear",
+   "voice_design": "Confident Russian man around 30, low warm baritone, calm and unhurried, short phrases, quiet strength, slight dry humor, native Russian speaker from southern Russia, natural conversational delivery, not theatrical"
+  },
+  "GRIG": {
+   "name_ru": "Григорьич",
+   "anchor": "Grigorich, a 63-year-old Russian construction foreman, short and stocky, weathered face with deep wrinkles, thick grey walrus mustache, bushy grey eyebrows, skeptical squint, olive quilted work vest (telogreika) over a checked flannel shirt, dark trousers, worn black boots, scratched yellow hard hat, old steel thermos with a red cap",
+   "voice_design": "Gruff Russian man in his sixties, husky smoker's bass, grumbling, slow with pauses, sighs and mumbles, warm underneath, native Russian working-class speech"
+  },
+  "AZIZ": {
+   "name_ru": "Азиз",
+   "anchor": "Aziz, a 45-year-old site manager of Central Asian descent, well-groomed, slightly heavy build, short neat black hair, clean-shaven, wide charming salesman smile, sly eyes, expensive black puffer jacket over spotless light-grey overalls, gold signet ring, holds a smartphone, his perfectly clean white hard hat is never on his head",
+   "voice_design": "Smooth Russian-speaking man about 45, velvety mid-low voice, salesman charm, sweet persuasive intonation like a business coach, native fluent Russian with no accent"
+  },
+  "MERT": {
+   "name_ru": "Мерт",
+   "anchor": "Mert, a 40-year-old Turkish construction manager, lean and composed, neat short dark beard, calm attentive brown eyes, navy blue company uniform jacket with a red stripe, white hard hat with a red stripe, silver stopwatch on a cord, perfectly tidy appearance",
+   "voice_design": "Calm composed man about 40, even measured mid voice, polite and precise, speaks Russian fluently with a very light Turkish accent, few words"
+  },
+  "ZHORA": {
+   "name_ru": "Жора",
+   "anchor": "Zhora, a 40-year-old concrete truck driver, chubby, round red face, three-day stubble, shifty eyes, olive flat cap, blue-and-white striped telnyashka shirt under an open faded denim jacket, worn trousers",
+   "voice_design": "Fast-talking Russian man about 40, slightly high nasal voice, nervous chuckles, sly and fidgety, swallows word endings, native colloquial Russian"
+  },
+  "KID": {
+   "name_ru": "Матвей в детстве",
+   "anchor": "little Matvey, an 8-year-old boy with messy dark-blond hair, freckles, red t-shirt, blue shorts, scraped knees, determined look, same grey-blue eyes as adult Matvey",
+   "voice_design": null
+  },
+  "NARR": {
+   "name_ru": "Рассказчица",
+   "anchor": null,
+   "voice_design": "Warm Russian female storyteller, 35 to 45 years old, soft clear voice with a smile, unhurried, cozy fairy-tale narrator for a family animated series, native Russian"
+  }
+ },
+ "locations": {
+  "L1": "wide view at dawn of the misty Obvodny canal embankment in Saint Petersburg, huge 19th-century red brick textile factory with two rows of tall arched windows, some windows broken, crenellated parapet, yellow tower crane in the front yard, green corrugated construction fence, granite canal parapet, pink and peach sky, seagulls",
+  "L2": "interior of a cramped construction site cabin, pine plank walls, a large paper work schedule pinned to the wall covered with red bars, three hard hats on hooks, old wooden table with a steel thermos and an enamel mug, small window showing a red brick factory and a crane, warm practical light",
+  "L3": "interior of a surprisingly luxurious site office trailer, leather executive armchair, glossy dark wooden desk with a spotless white hard hat on it, expensive coffee machine, red patterned carpet, framed motivational poster, window with view of a construction site, cool flattering light",
+  "L4": "old weathered wooden plank fence between two construction sites, one board missing leaving a narrow gap, muddy ground with puddles, over the fence a neat modern building in scaffolding and a clean white crane are visible, overcast morning light",
+  "L5": "perfectly organized modern construction site, clean concrete frame building wrapped in blue scaffolding, workers in identical navy uniforms with red stripes and white hard hats, neatly stacked materials under blue covers, white road markings, bright morning light",
+  "L6": "muddy construction yard in front of a red brick factory wall with arched windows, rebar bundles, wooden formwork boards, puddles, two site cabins in the background (one blue, one grey), an old rusty orange concrete mixer truck with a dented drum, overcast daylight",
+  "L7": "interior of an old red brick factory hall at sunset, huge arched windows with warm orange sunlight streaming in, freshly poured grey concrete floor slab with steel rebar mesh, yellow concrete pump hose hanging from above, dust in light beams",
+  "L8": "warm nostalgic memory of a small mining town in southern Russia, golden steppe grass, big dark conical spoil-tip hills on the horizon, mine headframe silhouette, small house with a slate roof and a wooden fence, golden sunset, soft hazy glow, slightly faded film look",
+  "L9": "weathered wooden fence between construction sites at dusk, deep blue-violet sky, red brick factory silhouette with a few warmly lit windows, a metal stepladder behind the fence on the neighbor side",
+  "L10": "dark interior of an old factory roof, massive rusty riveted steel roof truss, flaking rust, skylights with dim blue evening light, dust particles, ominous mood"
+ },
+ "lines": [
+  {
+   "id": "N1",
+   "speaker": "NARR",
+   "text_v3": "[warmly] Это Матвей. Он вырос в шахтёрском городе Шахты… на юге России.",
+   "phone_filter": false
+  },
+  {
+   "id": "N2",
+   "speaker": "NARR",
+   "text_v3": "Теперь он в Петербурге. И задача у него — ни много ни мало — превратить старую фабрику в школу.",
+   "phone_filter": false
+  },
+  {
+   "id": "M1",
+   "speaker": "MATVEY",
+   "text_v3": "[quietly, with a half-smile] Сто тридцать лет тут ткали ткань. Теперь будут учить детей.",
+   "phone_filter": false
+  },
+  {
+   "id": "N3",
+   "speaker": "NARR",
+   "text_v3": "Школу надо открыть к первому сентября. А стройка… отстаёт.",
+   "phone_filter": false
+  },
+  {
+   "id": "G1",
+   "speaker": "GRIG",
+   "text_v3": "[grumbling] Ещё один инженер. Прошлый, вон, два дня продержался.",
+   "phone_filter": false
+  },
+  {
+   "id": "M2",
+   "speaker": "MATVEY",
+   "text_v3": "[calmly] Я не прошлый. А почему график красный?",
+   "phone_filter": false
+  },
+  {
+   "id": "G2",
+   "speaker": "GRIG",
+   "text_v3": "[sighs] От стыда. Сегодня заливаем перекрытие. Не зальём — станет, это… багровым.",
+   "phone_filter": false
+  },
+  {
+   "id": "M3",
+   "speaker": "MATVEY",
+   "text_v3": "[firmly] Зальём.",
+   "phone_filter": false
+  },
+  {
+   "id": "G3",
+   "speaker": "GRIG",
+   "text_v3": "[grudgingly] Ну-ну. Иди к начальнику участка. Наставник твой.",
+   "phone_filter": false
+  },
+  {
+   "id": "A1",
+   "speaker": "AZIZ",
+   "text_v3": "[cheerfully, salesman tone] О-о, добро пожаловать! Я твой наставник. Научу всему: где взять, как провести, кому подписать.",
+   "phone_filter": false
+  },
+  {
+   "id": "M4",
+   "speaker": "MATVEY",
+   "text_v3": "Слушаю.",
+   "phone_filter": false
+  },
+  {
+   "id": "A2",
+   "speaker": "AZIZ",
+   "text_v3": "[lowers voice] Значит, так. Всё, что ты тут заработаешь — премии, сверхурочные, — десять процентов мне. [chuckles] За науку.",
+   "phone_filter": false
+  },
+  {
+   "id": "M5",
+   "speaker": "MATVEY",
+   "text_v3": "[calm, firm] Нет. [short pause] И больше мне такое не предлагай.",
+   "phone_filter": false
+  },
+  {
+   "id": "N5",
+   "speaker": "NARR",
+   "text_v3": "Дань — это когда просто так забирают чужие деньги. Матвей платить не будет.",
+   "phone_filter": false
+  },
+  {
+   "id": "A3",
+   "speaker": "AZIZ",
+   "text_v3": "[into the phone, sly] Жора? Вези, как договаривались.",
+   "phone_filter": false
+  },
+  {
+   "id": "N6",
+   "speaker": "NARR",
+   "text_v3": "За забором — соседи, турецкая компания. Строят быстро и аккуратно.",
+   "phone_filter": false
+  },
+  {
+   "id": "T1",
+   "speaker": "MERT",
+   "text_v3": "[politely, slightly ironic] Доброе утро, сосед. Красивый у вас график. Красный.",
+   "phone_filter": false
+  },
+  {
+   "id": "M6",
+   "speaker": "MATVEY",
+   "text_v3": "[grinning] К сентябрю позеленеет.",
+   "phone_filter": false
+  },
+  {
+   "id": "Z1",
+   "speaker": "ZHORA",
+   "text_v3": "[fast, shifty] Бетон, как заказывали! Ну… почти. Чуток подешевле. Разницы-то никто не заметит, а?",
+   "phone_filter": false
+  },
+  {
+   "id": "N7",
+   "speaker": "NARR",
+   "text_v3": "Бетон разбавили водой. Он дешевле, но слабый. Школа из такого может треснуть.",
+   "phone_filter": false
+  },
+  {
+   "id": "M7",
+   "speaker": "MATVEY",
+   "text_v3": "[serious] Заметят. Через двадцать лет. Дети. В спортзале.",
+   "phone_filter": false
+  },
+  {
+   "id": "N8",
+   "speaker": "NARR",
+   "text_v3": "Матвей проверяет бетон конусом. Хороший — стоит горкой…",
+   "phone_filter": false
+  },
+  {
+   "id": "G4",
+   "speaker": "GRIG",
+   "text_v3": "[deadpan] Водой разбавили. Как борщ в столовой.",
+   "phone_filter": false
+  },
+  {
+   "id": "A4",
+   "speaker": "AZIZ",
+   "text_v3": "[sweetly, persuasive] Матвей, дорогой, подпиши. Это мой человек везёт. Разницу поделим — вот и дань твоя сразу оплачена.",
+   "phone_filter": true
+  },
+  {
+   "id": "N10",
+   "speaker": "NARR",
+   "text_v3": "Вот и схема Азиза: Жора — его человек. А разницу в деньгах — себе в карман.",
+   "phone_filter": false
+  },
+  {
+   "id": "M8",
+   "speaker": "MATVEY",
+   "text_v3": "[firm, not raising voice] Сто процентов бетона. Не меньше.",
+   "phone_filter": false
+  },
+  {
+   "id": "Z2",
+   "speaker": "ZHORA",
+   "text_v3": "[panicking] Да у меня там всё застывает! Сливаю или уезжаю?!",
+   "phone_filter": false
+  },
+  {
+   "id": "M9",
+   "speaker": "MATVEY",
+   "text_v3": "[calmly] Сливай. Только сначала напиши вот здесь: «Бетон разбавлен водой». И распишись.",
+   "phone_filter": false
+  },
+  {
+   "id": "N11",
+   "speaker": "NARR",
+   "text_v3": "Подписать такую бумагу — значит признаться в обмане.",
+   "phone_filter": false
+  },
+  {
+   "id": "A5",
+   "speaker": "AZIZ",
+   "text_v3": "[annoyed sigh] Ладно… Жора, разворачивайся. Вези нормальный. Сорок минут.",
+   "phone_filter": true
+  },
+  {
+   "id": "A6",
+   "speaker": "AZIZ",
+   "text_v3": "[coldly] А с тобой, Матвей, мы ещё поговорим. О науке.",
+   "phone_filter": true
+  },
+  {
+   "id": "M10",
+   "speaker": "MATVEY",
+   "text_v3": "[calm] Поговорим.",
+   "phone_filter": false
+  },
+  {
+   "id": "N12",
+   "speaker": "NARR",
+   "text_v3": "Через сорок минут — настоящий бетон. Видите? Он держит форму!",
+   "phone_filter": false
+  },
+  {
+   "id": "N13",
+   "speaker": "NARR",
+   "text_v3": "Заливали до самого заката. А Матвей вспомнил родные Шахты.",
+   "phone_filter": false
+  },
+  {
+   "id": "M11",
+   "speaker": "MATVEY",
+   "text_v3": "[softly] Дома тоже всё строили на совесть. Потому и стоит.",
+   "phone_filter": false
+  },
+  {
+   "id": "G5",
+   "speaker": "GRIG",
+   "text_v3": "[gruffly, hiding warmth] Ну… Похоже, ты продержишься дольше двух дней.",
+   "phone_filter": false
+  },
+  {
+   "id": "N14",
+   "speaker": "NARR",
+   "text_v3": "Григорьич налил Матвею чаю. Значит, принял.",
+   "phone_filter": false
+  },
+  {
+   "id": "T2",
+   "speaker": "MERT",
+   "text_v3": "Вы потеряли сорок минут.",
+   "phone_filter": false
+  },
+  {
+   "id": "M12",
+   "speaker": "MATVEY",
+   "text_v3": "[calm smile] Зато школа простоит сто лет.",
+   "phone_filter": false
+  },
+  {
+   "id": "T3",
+   "speaker": "MERT",
+   "text_v3": "[after a pause, respectfully] Уважаю.",
+   "phone_filter": false
+  },
+  {
+   "id": "G6",
+   "speaker": "GRIG",
+   "text_v3": "[low, ominous] А вот это, инженер, уже твоя завтрашняя проблема.",
+   "phone_filter": false
+  },
+  {
+   "id": "N16",
+   "speaker": "NARR",
+   "text_v3": "[intriguing] Что же случилось со старой фермой? Узнаем в следующей серии.",
+   "phone_filter": false
+  }
+ ],
+ "shots": [
+  {
+   "id": "K01",
+   "start": 0,
+   "end": 3,
+   "duration": 3,
+   "location": "L1",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "N1"
+   ],
+   "overlay": null,
+   "action": "medium tracking shot, {MATVEY} walks confidently along the misty canal embankment at dawn carrying a backpack, steady stride, looks ahead with calm determination, camera tracks alongside"
+  },
+  {
+   "id": "K02",
+   "start": 3,
+   "end": 7,
+   "duration": 4,
+   "location": "L8",
+   "characters": [
+    "KID"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "nostalgic flashback, {KID} carefully stacks old red bricks into a small tower in a courtyard, spoil-tip hills in the golden background, soft hazy glow, slow push-in"
+  },
+  {
+   "id": "K03",
+   "start": 7,
+   "end": 13,
+   "duration": 6,
+   "location": "L1",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "N2"
+   ],
+   "overlay": null,
+   "action": "wide shot, a concrete slab hangs from the crane hook and glides low over {MATVEY} as he walks to the factory gate, he does not flinch, glances up calmly and keeps walking, fog drifting, slow push-in to the factory"
+  },
+  {
+   "id": "K04",
+   "start": 13,
+   "end": 17,
+   "duration": 4,
+   "location": "L1",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "overlay": "banner_school",
+   "action": "low angle medium close-up, {MATVEY} stops at the gate and looks up at the old factory facade, confident half-smile, speaks one calm sentence, morning light on his face"
+  },
+  {
+   "id": "K05",
+   "start": 17,
+   "end": 22,
+   "duration": 5,
+   "location": "L2",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "N3"
+   ],
+   "overlay": null,
+   "action": "{MATVEY} enters the cramped cabin, drops his backpack by the door, camera slowly pans to the paper work schedule on the wall covered in red bars and holds on it"
+  },
+  {
+   "id": "K06",
+   "start": 22,
+   "end": 32,
+   "duration": 10,
+   "location": "L2",
+   "characters": [
+    "GRIG",
+    "MATVEY"
+   ],
+   "lines": [
+    "G1",
+    "M2"
+   ],
+   "overlay": null,
+   "action": "{GRIG} sits at the table and pours tea from his thermos only into his own mug, glances at {MATVEY} skeptically and speaks; {MATVEY} stands relaxed, answers calmly and nods at the red schedule, two-shot"
+  },
+  {
+   "id": "K07",
+   "start": 32,
+   "end": 40,
+   "duration": 8,
+   "location": "L2",
+   "characters": [
+    "GRIG",
+    "MATVEY"
+   ],
+   "lines": [
+    "G2",
+    "M3",
+    "G3"
+   ],
+   "overlay": null,
+   "action": "{GRIG} explains grumpily; {MATVEY} answers with one short confident word; {GRIG} raises an eyebrow with a hint of respect, hands him a rolled-up copy of the schedule and nods toward the door"
+  },
+  {
+   "id": "K08",
+   "start": 40,
+   "end": 46,
+   "duration": 6,
+   "location": "L3",
+   "characters": [
+    "AZIZ",
+    "MATVEY"
+   ],
+   "lines": [
+    "A1"
+   ],
+   "overlay": null,
+   "action": "{AZIZ} lounges in a leather armchair talking on a phone, waves {MATVEY} in with the other hand and points to a chair, wide charming smile; {MATVEY} sits down calmly holding the rolled schedule"
+  },
+  {
+   "id": "K09",
+   "start": 46,
+   "end": 52,
+   "duration": 6,
+   "location": "L3",
+   "characters": [
+    "AZIZ",
+    "MATVEY"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "overlay": null,
+   "action": "medium two-shot, {AZIZ} spreads his arms like a motivational speaker; {MATVEY} listens with a steady gaze and says one short word"
+  },
+  {
+   "id": "K10",
+   "start": 52,
+   "end": 58,
+   "duration": 6,
+   "location": "L3",
+   "characters": [
+    "AZIZ"
+   ],
+   "lines": [
+    "A2"
+   ],
+   "overlay": null,
+   "action": "close-up, {AZIZ} leans forward over the desk, lowers his voice and smiles slyly while explaining a deal, taps the desk with a ring-wearing finger"
+  },
+  {
+   "id": "K11",
+   "start": 58,
+   "end": 62,
+   "duration": 4,
+   "location": "L3",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "M5"
+   ],
+   "overlay": null,
+   "action": "close-up, {MATVEY} does not blink, answers firmly and quietly, faint unimpressed half-smile, no hesitation"
+  },
+  {
+   "id": "K12",
+   "start": 62,
+   "end": 65,
+   "duration": 3,
+   "location": "L3",
+   "characters": [
+    "AZIZ"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "close-up, {AZIZ}'s wide smile freezes for a second, his eyes go cold, then the smile slowly returns"
+  },
+  {
+   "id": "K13",
+   "start": 65,
+   "end": 70,
+   "duration": 5,
+   "location": "L3",
+   "characters": [
+    "MATVEY",
+    "AZIZ"
+   ],
+   "lines": [
+    "N5",
+    "A3"
+   ],
+   "overlay": null,
+   "action": "{MATVEY} stands up and leaves the trailer without looking back; {AZIZ} watches him go, picks up his phone and speaks into it with a sly grin"
+  },
+  {
+   "id": "K14",
+   "start": 70,
+   "end": 73,
+   "duration": 3,
+   "location": "L4",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "{MATVEY} walks along the wooden fence studying an unrolled paper schedule with red bars, stops at a gap between the boards and looks through"
+  },
+  {
+   "id": "K15",
+   "start": 73,
+   "end": 79,
+   "duration": 6,
+   "location": "L5",
+   "characters": [
+    "MERT"
+   ],
+   "lines": [
+    "N6"
+   ],
+   "overlay": null,
+   "action": "POV through a gap in a wooden fence with dark blurred edges, {MERT} clicks his stopwatch and at that exact moment a spotless white concrete mixer truck rolls in, workers in identical uniforms move in perfect sync"
+  },
+  {
+   "id": "K16",
+   "start": 79,
+   "end": 83,
+   "duration": 4,
+   "location": "L5",
+   "characters": [
+    "MERT"
+   ],
+   "lines": [
+    "T1"
+   ],
+   "overlay": null,
+   "action": "{MERT} notices someone watching through the fence gap, walks closer, glances at a red paper schedule visible in the gap and says one polite ironic line, calm face"
+  },
+  {
+   "id": "K17",
+   "start": 83,
+   "end": 86,
+   "duration": 3,
+   "location": "L4",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "M6"
+   ],
+   "overlay": null,
+   "action": "medium close-up, {MATVEY} lowers the schedule, looks straight through the fence gap and answers with a confident grin"
+  },
+  {
+   "id": "K18",
+   "start": 86,
+   "end": 89,
+   "duration": 3,
+   "location": "L6",
+   "characters": [
+    "ZHORA"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "an old rusty orange concrete mixer truck rattles into the muddy yard puffing black smoke, the drum squeaks, {ZHORA} leans out of the cab window with a crumpled note"
+  },
+  {
+   "id": "K19",
+   "start": 89,
+   "end": 95,
+   "duration": 6,
+   "location": "L6",
+   "characters": [
+    "ZHORA",
+    "MATVEY",
+    "GRIG"
+   ],
+   "lines": [
+    "Z1"
+   ],
+   "overlay": null,
+   "action": "{ZHORA} steps down from the cab and talks too fast with a shifty smile, waving a delivery note; {MATVEY} and {GRIG} stand with arms crossed"
+  },
+  {
+   "id": "K20",
+   "start": 95,
+   "end": 102,
+   "duration": 7,
+   "location": "L6",
+   "characters": [],
+   "lines": [
+    "N7"
+   ],
+   "overlay": "sign_water",
+   "action": "close-up of a truck chute pouring watery runny grey concrete that splashes like soup into a puddle, droplets flying, unappetizing texture"
+  },
+  {
+   "id": "K21",
+   "start": 102,
+   "end": 107,
+   "duration": 5,
+   "location": "L6",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "M7"
+   ],
+   "overlay": null,
+   "action": "medium close-up, {MATVEY} dips a finger into the runny concrete, rubs it between fingers, looks at the driver and speaks calmly and seriously"
+  },
+  {
+   "id": "K22",
+   "start": 107,
+   "end": 115,
+   "duration": 8,
+   "location": "L6",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "N8"
+   ],
+   "overlay": null,
+   "action": "close-up on a steel sheet on the ground, {MATVEY}'s hands fill a metal slump cone with concrete and lift it straight up, the concrete immediately collapses and spreads into a flat watery pancake, slow motion"
+  },
+  {
+   "id": "K23",
+   "start": 115,
+   "end": 119,
+   "duration": 4,
+   "location": "L6",
+   "characters": [
+    "GRIG"
+   ],
+   "lines": [
+    "G4"
+   ],
+   "overlay": null,
+   "action": "{GRIG} silently sets his enamel mug of very strong tea next to the concrete puddle, a spoon stands upright in the tea, deadpan face, then says one dry line"
+  },
+  {
+   "id": "K24",
+   "start": 119,
+   "end": 127,
+   "duration": 8,
+   "location": "L6",
+   "characters": [
+    "MATVEY",
+    "AZIZ"
+   ],
+   "lines": [
+    "A4"
+   ],
+   "overlay": "phone_screen",
+   "action": "close-up of a vibrating smartphone in {MATVEY}'s hand with an incoming call, he taps the speaker button; in the background, in the window of a distant cabin, {AZIZ} waves with a phone at his ear"
+  },
+  {
+   "id": "K25",
+   "start": 127,
+   "end": 134,
+   "duration": 7,
+   "location": "L6",
+   "characters": [
+    "ZHORA"
+   ],
+   "lines": [
+    "N10"
+   ],
+   "overlay": null,
+   "action": "close-up, {ZHORA} hears a voice on a speakerphone, his eyes dart guiltily to the side, he hides the delivery note behind his back"
+  },
+  {
+   "id": "K26",
+   "start": 134,
+   "end": 140,
+   "duration": 6,
+   "location": "L6",
+   "characters": [
+    "MATVEY",
+    "ZHORA"
+   ],
+   "lines": [
+    "M8",
+    "Z2"
+   ],
+   "overlay": null,
+   "action": "{MATVEY} answers into the phone firmly without raising his voice; {ZHORA} panics, points at the rotating drum and shouts a question"
+  },
+  {
+   "id": "K27",
+   "start": 140,
+   "end": 147,
+   "duration": 7,
+   "location": "L6",
+   "characters": [
+    "MATVEY",
+    "ZHORA"
+   ],
+   "lines": [
+    "M9"
+   ],
+   "overlay": null,
+   "action": "{MATVEY} calmly takes the delivery note from {ZHORA}, hands it back with a pen and points where to write, steady confident gesture"
+  },
+  {
+   "id": "K28",
+   "start": 147,
+   "end": 153,
+   "duration": 6,
+   "location": "L6",
+   "characters": [
+    "ZHORA"
+   ],
+   "lines": [
+    "N11"
+   ],
+   "overlay": null,
+   "action": "close-up, {ZHORA} freezes with the pen above the paper, a drop of sweat runs down his temple, his eyes dart left and right, slow push-in, tense silence"
+  },
+  {
+   "id": "K29",
+   "start": 153,
+   "end": 159,
+   "duration": 6,
+   "location": "L6",
+   "characters": [
+    "ZHORA"
+   ],
+   "lines": [
+    "A5"
+   ],
+   "overlay": null,
+   "action": "{ZHORA} exhales with relief, gives back the pen, runs to the cab, the old truck turns around and drives away in a cloud of black smoke"
+  },
+  {
+   "id": "K30",
+   "start": 159,
+   "end": 163,
+   "duration": 4,
+   "location": "L6",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "A6",
+    "M10"
+   ],
+   "overlay": null,
+   "action": "medium close-up, {MATVEY} listens to a threat on the speakerphone without emotion, answers with one calm word, ends the call and puts the phone in his pocket"
+  },
+  {
+   "id": "K31",
+   "start": 163,
+   "end": 166,
+   "duration": 3,
+   "location": "L6",
+   "characters": [
+    "ZHORA"
+   ],
+   "lines": [],
+   "overlay": "title_40min",
+   "action": "the same old rusty orange truck returns into the yard, {ZHORA} in the cab looks sheepish and avoids eye contact"
+  },
+  {
+   "id": "K32",
+   "start": 166,
+   "end": 172,
+   "duration": 6,
+   "location": "L6",
+   "characters": [
+    "GRIG"
+   ],
+   "lines": [
+    "N12"
+   ],
+   "overlay": null,
+   "action": "close-up on a steel sheet, hands lift a metal slump cone and the concrete keeps its cone shape perfectly, only slightly settling; {GRIG}'s hand enters frame with a thumbs-up"
+  },
+  {
+   "id": "K33",
+   "start": 172,
+   "end": 177,
+   "duration": 5,
+   "location": "L7",
+   "characters": [],
+   "lines": [
+    "N13"
+   ],
+   "overlay": null,
+   "action": "time-lapse feeling, a concrete pump hose pours grey concrete across the rebar mesh, workers level it with rakes, the light through the arched windows changes from daylight to deep orange sunset"
+  },
+  {
+   "id": "K34",
+   "start": 177,
+   "end": 179,
+   "duration": 2,
+   "location": "L8",
+   "characters": [
+    "KID"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "nostalgic flashback, {KID} stands proudly next to his finished brick tower which stays standing, golden sunset, soft haze"
+  },
+  {
+   "id": "K35",
+   "start": 179,
+   "end": 183,
+   "duration": 4,
+   "location": "L7",
+   "characters": [
+    "MATVEY"
+   ],
+   "lines": [
+    "M11"
+   ],
+   "overlay": null,
+   "action": "medium close-up, {MATVEY} stands at an arched window lit by orange sunset, looks at the fresh concrete slab, speaks quietly with warmth"
+  },
+  {
+   "id": "K36",
+   "start": 183,
+   "end": 191,
+   "duration": 8,
+   "location": "L7",
+   "characters": [
+    "GRIG",
+    "MATVEY"
+   ],
+   "lines": [
+    "G5",
+    "N14"
+   ],
+   "overlay": null,
+   "action": "{GRIG} pours tea from his thermos into a second mug and hands it to {MATVEY} with a grumpy nod and says one line; they stand side by side and sip, silhouettes against the sunset"
+  },
+  {
+   "id": "K37",
+   "start": 191,
+   "end": 198,
+   "duration": 7,
+   "location": "L9",
+   "characters": [
+    "MERT",
+    "MATVEY"
+   ],
+   "lines": [
+    "T2",
+    "M12",
+    "T3"
+   ],
+   "overlay": null,
+   "action": "{MERT} on a stepladder looks over the fence at dusk and speaks; {MATVEY} answers calmly; {MERT} studies him, puts away his stopwatch without clicking it, says one word of respect and climbs down"
+  },
+  {
+   "id": "K38",
+   "start": 198,
+   "end": 201,
+   "duration": 3,
+   "location": "L9",
+   "characters": [
+    "MATVEY",
+    "GRIG"
+   ],
+   "lines": [],
+   "overlay": null,
+   "action": "a long metallic creak echoes, {MATVEY} and {GRIG} turn their heads sharply toward the factory"
+  },
+  {
+   "id": "K39",
+   "start": 201,
+   "end": 209,
+   "duration": 8,
+   "location": "L10",
+   "characters": [],
+   "lines": [
+    "G6"
+   ],
+   "overlay": null,
+   "action": "slow tilt up from a dark brick wall to a massive rusty riveted roof truss, it creaks and sags slightly in the middle, flakes of rust fall through a beam of blue light, a small crack appears in the lower chord"
+  },
+  {
+   "id": "K40",
+   "start": 209,
+   "end": 213,
+   "duration": 4,
+   "location": "L10",
+   "characters": [],
+   "lines": [
+    "N16"
+   ],
+   "overlay": "end_title",
+   "action": "extreme close-up on the crack in the rusty truss, dust falls, slow fade to black"
+  }
+ ],
+ "overlays": {
+  "banner_school": "Баннер на фасаде: «ШКОЛА · ОТКРЫТИЕ 1 СЕНТЯБРЯ» (только если Veo нарисовал нечитаемо)",
+  "sign_water": "Табличка в рамке, как в старых мультфильмах: «вода + бетон = слабо!»",
+  "phone_screen": "На экране телефона: «Азиз — наставник»",
+  "title_40min": "Титр: «Через сорок минут»",
+  "end_title": "Финальный титр: «МАТВЕЙ СТРОИТ» / «Серия 1 · Почти такой же бетон»"
+ }
+}

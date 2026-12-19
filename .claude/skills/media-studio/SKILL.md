@@ -28,6 +28,33 @@ paid from the user's ElevenLabs credits. No separate Google key is needed.
   with curl, then assemble with `assemble.py`. If the download host is blocked,
   give the user the links and propose allowing that host.
 
+## Hybrid route for long animated episodes (the default for "Матвей строит")
+
+Veo costs ~2.4k–19k credits per 8 s, so a 2–4 min episode is too expensive.
+The user chose the hybrid route instead; it costs ~9k credits per episode.
+The reference implementation is `media/projects/2026-12-19-matvey-s01e01/`
+(read its `brief.md`).
+- **Art**: images come from `gemini-nano-banana-3` at 2K, ~153 credits each,
+  ~229 with a reference wired. Make:
+  - backgrounds and inserts at 16:9;
+  - characters with `background: transparent`, full body plus chest-up (`mcu_*`);
+  - a `mcu_*_open` edit of each chest-up ("Edit the provided image. Change: mouth
+    open mid-speech… Keep everything else pixel-identical"), with the base
+    generation wired via `creative_add_flow_asset_node`.
+  - Reuse the series' character nodes as references so faces stay consistent.
+- **Voices**: one `eleven_v4` call per speaker, lines separated by blank lines.
+  Split per line with `episode/split_lines.py`, which uses the returned word timings.
+- **Music and SFX**: generate with `creative_generate_in_flow`:
+  - music: `eleven_music_v2_5`, `duration_seconds`, `instrumental`, ~7.5 credits/s;
+  - sfx: `eleven_text_to_sound_v3`, ~8 credits each.
+- **Animation**: copy the project's `episode/` folder (`lib.py`, `shots.py`,
+  `render.py`) and rewrite `shots.py` for the new script. Work in this order:
+  1. `render.py preview` to check frames;
+  2. `video`, `audio`, `final`.
+- Download every result with `media/tools/el_download.py <saved status json> <dir> name=session_id …`.
+- Keep raw PNGs out of git (`assets/raw/`); commit WebP copies in `assets/web/`.
+  Commit a re-encoded `final_web.mp4` under 100 MB.
+
 ## Fallback: direct API scripts
 
 Tools (run from the repo root):

@@ -1,2 +1,4 @@
 media/projects/*/work/
 __pycache__/
+media/projects/*/assets/raw/
+media/projects/*/final.mp4
