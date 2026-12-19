@@ -11,6 +11,25 @@ models, assemble, show the result, and apply their corrections. Don't ask
 questions you can answer with a sensible default; state the defaults you chose
 in one line instead.
 
+## Main route: the ElevenLabs connector (Elevenlabs_MCP)
+
+Both video (Veo 3.1) and voice run through the connected ElevenLabs connector,
+paid from the user's ElevenLabs credits. No separate Google key is needed.
+- One project = one flow: call `creative_create_flow` first and pass its `flow_id`
+  to every generation of the project.
+- Video: `creative_generate_video` with `model_id` `veo-3.1-generate-001`
+  (`veo-3.1-fast-generate-001` for cheap drafts). Read `creative_get_model_guide`
+  for it once per session. Before generating, call with `estimate_only: true`
+  for all scenes, tell the user the total credit cost in one line and wait for "да".
+- Voice: `creative_list_voices` to pick a voice, then `creative_generate_speech`.
+- Poll `creative_get_flow_run_status` (wait `poll_after_seconds`) until done; never
+  repeat a generation call to retry, that charges again.
+- Download the `generation_links` into `work/scene_NN.mp4` / `work/vo_NN.mp3`
+  with curl, then assemble with `assemble.py`. If the download host is blocked,
+  give the user the links and propose allowing that host.
+
+## Fallback: direct API scripts
+
 Tools (run from the repo root):
 - `media/tools/veo_generate.py`: one Veo clip per call (`--help` for options)
 - `media/tools/tts_elevenlabs.py`: voiceover; `--list-voices` to pick a voice
@@ -45,7 +64,7 @@ Gemini/Veo: host `generativelanguage.googleapis.com`, header `x-goog-api-key`).
 7. **Save.** Commit `brief.md`, `plan.json` and the final video(s) and push, so
    nothing is lost when the container is reclaimed.
 
-Cost: Veo is billed per second of video. For a request of more than ~6 scenes,
+Cost: Veo is billed per second of video. Always estimate first (see above). For more than ~6 scenes,
 or any "сделай 10 вариантов"-type request, show the plan first and get a go-ahead.
 Otherwise go straight through.
 
