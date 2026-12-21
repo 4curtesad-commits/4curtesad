@@ -8,7 +8,7 @@ from lib import *  # noqa: F401,F403
 LINES = json.load(open(os.path.join(WORK, "lines.json")))
 SCRIPT = json.load(open(os.path.join(ROOT, "script.json")))
 PHONE = {l["id"] for l in SCRIPT["lines"] if l.get("phone_filter")}
-SPK = {"MATVEY": "matvey", "GRIG": "grig", "AZIZ": "aziz", "MERT": "mert", "ZHORA": "zhora"}
+SPK = {"BORUZDIN": "boruzdin", "MATVEY": "matvey", "GRIG": "grig", "AZIZ": "aziz", "MERT": "mert", "ZHORA": "zhora"}
 BG = (2720, 1530)
 
 
@@ -187,7 +187,24 @@ def k07(t, S):
 
 
 def k08(t, S):
-    fr = two_shot(S, t, "L3.jpg", "matvey", "aziz", k0=(1300, 800, 1.2), k1=(1350, 800, 1.28), lx=480, rx=1420)
+    """Boruzdin, phone in hand, introduces Aziz and rushes out to the right."""
+    fr, _ = bg_frame("L3.jpg", t, S.dur, (1300, 800, 1.2), (1350, 800, 1.28), blur=9)
+    mcu(fr, S, t, "matvey", 480, 980)
+    out = S.line_start("B1") + 7.6  # "[into the phone] Да! Иду, иду!"
+    k = ease(clamp((t - out) / 1.6))
+    jitter = 6 * math.sin(t * 9) if S.talking("BORUZDIN", t) else 0  # fidgety, in a hurry
+    emph = 1.0 + (0.02 if S.talking("BORUZDIN", t) else 0)
+    mcu(fr, S, t, "boruzdin", 1420 + jitter + k * 1100, 1000 * emph, phase=1.7)
+    return finish(fr, t, S)
+
+
+def k08a(t, S):
+    """Door closed behind the chief: Aziz rises from the armchair as if it were his own."""
+    fr, _ = bg_frame("L3.jpg", t, S.dur, (1400, 800, 1.22), (1450, 800, 1.3), blur=9)
+    mcu(fr, S, t, "matvey", 480, 980)
+    rise = ease(clamp((t - 1.0) / 2.2))
+    emph = 1.0 + (0.02 if S.talking("AZIZ", t) else 0)
+    mcu(fr, S, t, "aziz", 1420, 980 * emph, y_bottom=H + 20 + (1 - rise) * 260, phase=1.7)
     return finish(fr, t, S)
 
 
@@ -373,7 +390,7 @@ def phone_label(fr, cam, k):
     s = cam.s
     d.rounded_rectangle([cx - 128 * s, cy - 30 * s, cx + 128 * s, cy + 30 * s], radius=int(12 * s),
                         fill=(30, 40, 52, int(255 * k)))
-    text_center(d, cx, cy, "Азиз — наставник", font(FONT_B, 29 * s), (255, 255, 255, int(255 * k)))
+    text_center(d, cx, cy, "Азиз — бай", font(FONT_B, 29 * s), (255, 255, 255, int(255 * k)))
     return Image.alpha_composite(fr.convert("RGBA"), ov).convert("RGB")
 
 
@@ -552,7 +569,8 @@ SEGS = [
     Seg("K05", 5, ["N3"], k05),
     Seg("K06", 10, ["G1", "M2"], k06, gap=0.45),
     Seg("K07", 8, ["G2", "M3", "G3"], k07, gap=0.4),
-    Seg("K08", 6, ["A1"], k08),
+    Seg("K08", 8, ["B1"], k08, tail=1.2),
+    Seg("K08A", 10, ["N4", "A1"], k08a, lead=0.6, gap=0.5),
     Seg("K09", 3.5, ["M4"], k09, lead=1.4),
     Seg("K10", 6, ["A2"], k10),
     Seg("K11", 4, ["M5"], k11),

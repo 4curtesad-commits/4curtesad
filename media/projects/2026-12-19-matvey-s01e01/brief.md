@@ -61,3 +61,11 @@ python3 render.py final               # ../final.mp4
 - Изменены реплики G3, A1, A2, A4, N13 (рабочие Азиза показаны с хорошей стороны).
 - Для рендера нужны: арт Боруздина (в полный рост, по грудь, рот открыт),
   его голос, переозвучка изменённых реплик.
+
+### 2026-12-21 — v2 rendered (cheap, current style)
+- Boruzdin: `boruzdin.png` (full body), `mcu_boruzdin.png` (MCU); voice **Anton** `QCiPiWANTsij5BJhlGio`.
+- Re-voiced B1, G3, A1, A2, A4, N4, N13 → `assets/audio/v2_*.mp3`, cut by `episode/split_lines_v2.py`
+  (run after `split_lines.py`; it overrides those ids in `work/lines.json`).
+- New shots K08 (Boruzdin introduces Aziz, rushes out right) and K08A (Aziz rises from the chair). Phone label: «Азиз — бай».
+- Mouth-open image for Boruzdin was still pending at delivery; when `mcu_boruzdin_open.png` appears, re-render K08 and `final`.
+- Spent ≈ 1,150 credits (3 images × 229, TTS ≈ 440). Episode now 4:24.
