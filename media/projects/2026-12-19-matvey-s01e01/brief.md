@@ -69,3 +69,11 @@ python3 render.py final               # ../final.mp4
 - New shots K08 (Boruzdin introduces Aziz, rushes out right) and K08A (Aziz rises from the chair). Phone label: «Азиз — бай».
 - Mouth-open image for Boruzdin was still pending at delivery; when `mcu_boruzdin_open.png` appears, re-render K08 and `final`.
 - Spent ≈ 1,150 credits (3 images × 229, TTS ≈ 440). Episode now 4:24.
+
+### 2026-12-29: v3, comedy cut (user: v2 was boring; wants a hook, trade jokes, energy, no Americanisms)
+- Script: `script_v3.json` (v2 stays in `script.json`, still loaded by `episode/shots.py` for its helpers). Shots: `episode/shots3.py` (S01..S52), used by `render.py`.
+- Cold open on the bubbling concrete → freeze frame → title → «Четырьмя часами раньше». Flashbacks and explanatory narration removed.
+- Style rules: hard cuts, 1–5 s shots, punch-in on punchlines, music drops out for the joke, joke name plates, «Отставание от графика: 21 день» counter (20 at the end).
+- Wording: never «красный график»; say «отставание», «срыв сроков», «сроки горят».
+- Rebuild: `split_lines.py`, `split_lines_v2.py`, `split_lines_v3.py`, then `render.py video | audio | final`.
+- New art: emotion variants `mcu_{zhora_panic,aziz_angry,grig_moved,matvey_skept}`, `mcu_boruzdin_open`; font Russo One (OFL).

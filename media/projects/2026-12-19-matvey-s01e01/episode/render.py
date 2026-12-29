@@ -16,9 +16,9 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import FPS, H, W, WORK, ROOT, Image  # noqa: E402
-from shots import LINES, PHONE, SEGS  # noqa: E402
+from shots3 import AMB, END, LOUD, MUTE, PHONE, SEGS, SFX  # noqa: E402
 
-SEGDIR = os.path.join(WORK, "seg")
+SEGDIR = os.path.join(WORK, "seg3")
 SR = 48000
 
 
@@ -113,12 +113,6 @@ def ambience(n, seed, kind):
     return y * lfo
 
 
-AMB = {  # shot -> ambience kind and level
-    "out": {"K01", "K03", "K04", "K14", "K15", "K16", "K17", "K37", "K38"},
-    "room": {"K05", "K06", "K07", "K08", "K08A", "K09", "K10", "K11", "K12", "K13", "K33", "K35", "K36", "K39", "K40"},
-}
-
-
 def build_audio():
     tl, total = timeline()
     n = int(total * SR) + SR
@@ -130,11 +124,14 @@ def build_audio():
             a = read_wav(os.path.join(WORK, "lines", f"{lid}.wav"))
             if lid in PHONE:
                 a = phone_fx(a)
+            loud = np.abs(a) > 0.1 * np.abs(a).max()  # level the lines: whispers carry punchlines
+            a = a * min(0.19 / (np.sqrt(np.mean(a[loud] ** 2)) + 1e-6), 8.0)
+            a = np.tanh(a / 0.8) * 0.8
             i = int((t0 + st) * SR)
             dia[i:i + len(a)] += a[: n - i]
         kind = "out" if s.id in AMB["out"] else "room" if s.id in AMB["room"] else "yard"
-        if s.id in ("K02", "K34"):
-            continue  # memories: music only
+        if s.id in AMB["none"]:
+            continue  # title cards
         i0, i1 = int(t0 * SR), int((t0 + s.dur) * SR)
         src = pieces[kind]
         seg = np.resize(src[(i0 % len(src)):], i1 - i0)
@@ -146,20 +143,6 @@ def build_audio():
 
 
 AUD = os.path.join(ROOT, "assets", "audio")
-
-# (shot, offset in shot, file, start in file, length, gain, fade)
-SFX = [
-    ("K03", 0.0, "sfx_crane", 0.0, 6.5, 0.55, 0.8),
-    ("K15", 0.8, "sfx_click", 0.0, 0.48, 0.9, 0.0),
-    ("K18", 0.0, "sfx_truck", 0.0, 4.0, 0.7, 0.4),
-    ("K19", 0.0, "sfx_truck", 4.0, 3.0, 0.18, 1.0),
-    ("K20", 0.0, "sfx_pour", 0.0, 7.5, 0.6, 0.8),
-    ("K24", 0.0, "sfx_vibrate", 0.0, 1.3, 0.8, 0.1),
-    ("K29", 1.2, "sfx_truck", 8.0, 6.0, 0.7, 1.2),
-    ("K31", 0.0, "sfx_truck", 12.0, 3.8, 0.6, 0.6),
-    ("K38", 0.4, "sfx_creak", 0.0, 10.5, 0.85, 1.5),
-]
-
 
 def build_sfx_music():
     tl, total = timeline()
@@ -186,7 +169,7 @@ def build_sfx_music():
         if s.id in AMB["out"]:
             seg = np.resize(city[int((t0 * SR) % (len(city) - SR)):], int(s.dur * SR)).copy()
             place(seg, t0, 0.35, 0.3)
-    # music: main theme looped until K38, ducked under dialogue
+    # music: main theme looped until END, ducked under dialogue
     dia = read_wav(os.path.join(WORK, "dialogue.wav"))
     dia = np.resize(dia, n) if len(dia) < n else dia[:n]
     hop = SR // 50
@@ -194,8 +177,8 @@ def build_sfx_music():
     env = np.clip(env / (np.percentile(env[env > 1e-4], 70) + 1e-6), 0, 1)
     duck = np.repeat(1 - 0.62 * env, hop)
     duck = np.resize(duck, n)
-    main = read_wav(os.path.join(AUD, "music_main.mp3"))
-    t_end = start["K38"]
+    main = read_wav(os.path.join(AUD, "music_v3.mp3"))
+    t_end = start[END]
     mus = np.zeros(n, np.float32)
     xf = int(3 * SR)
     pos = 0
@@ -209,19 +192,20 @@ def build_sfx_music():
     e = int(t_end * SR)
     mus[e - k:e] *= np.linspace(1, 0, k)
     mus[e:] = 0
-    gain = np.full(n, 0.20, np.float32)
-    for sid in ("K02", "K34", "K33"):  # memories / time-lapse: music forward
-        s = next(x for x in SEGS if x.id == sid)
-        a, b = int(start[sid] * SR), int((start[sid] + s.dur) * SR)
-        gain[a:b] = 0.42
-    gain = np.convolve(gain, np.ones(SR // 2) / (SR // 2), "same").astype(np.float32)
+    gain = np.full(n, 0.17, np.float32)
+    dur = {s.id: s.dur for s in SEGS}
+    for sid in LOUD:
+        gain[int(start[sid] * SR):int((start[sid] + dur[sid]) * SR)] = 0.42
+    for sid, a, b in MUTE:  # silence sells the joke
+        gain[int((start[sid] + a) * SR):int((start[sid] + b) * SR)] = 0
+    gain = np.convolve(gain, np.ones(SR // 12) / (SR // 12), "same").astype(np.float32)
     out += mus * gain * duck
     end = read_wav(os.path.join(AUD, "music_end.mp3"))
-    tail = total - start["K38"]
+    tail = total - start[END]
     end = end[: int(tail * SR)].copy()
     k = int(1.5 * SR)
     end[-k:] *= np.linspace(1, 0, k)
-    place(end * duck[int(start["K38"] * SR):int(start["K38"] * SR) + len(end)], start["K38"], 0.45)
+    place(end * duck[int(start[END] * SR):int(start[END] * SR) + len(end)], start[END], 0.45)
     write_wav(os.path.join(WORK, "sfx_music.wav"), out)
     print("sfx/music ok")
 

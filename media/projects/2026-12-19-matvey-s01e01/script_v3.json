@@ -1,0 +1,749 @@
+{
+ "title": "Матвей строит — серия 1 «Почти такой же бетон»",
+ "version": 3,
+ "tone": "быстрая строительная комедия: завязка со скандала, шутка в каждой сцене, без калек с английского",
+ "characters": {
+  "MATVEY": {
+   "name_ru": "Матвей",
+   "anchor": "Matvey, a 30-year-old Russian construction engineer, tall and broad-shouldered, athletic build, short dark-blond hair, short neat stubble, strong jaw, calm confident grey-blue eyes, slight knowing half-smile, upright posture, worn dark-teal work jacket with orange reflective stripes, dark grey work trousers, brown leather work boots, orange hard hat with a small white north-star sticker, carpenter pencil behind right ear",
+   "voice_design": "Confident Russian man around 30, low warm baritone, calm and unhurried, short phrases, quiet strength, slight dry humor, native Russian speaker from southern Russia, natural conversational delivery, not theatrical"
+  },
+  "GRIG": {
+   "name_ru": "Григорьич",
+   "anchor": "Grigorich, a 63-year-old Russian construction foreman, short and stocky, weathered face with deep wrinkles, thick grey walrus mustache, bushy grey eyebrows, skeptical squint, olive quilted work vest (telogreika) over a checked flannel shirt, dark trousers, worn black boots, scratched yellow hard hat, old steel thermos with a red cap",
+   "voice_design": "Gruff Russian man in his sixties, husky smoker's bass, grumbling, slow with pauses, sighs and mumbles, warm underneath, native Russian working-class speech"
+  },
+  "BORUZDIN": {
+   "name_ru": "Боруздин",
+   "anchor": "Boruzdin, a 52-year-old Russian construction site chief (nachalnik uchastka), heavy build, completely bald shiny head, noticeably bulging pale-blue eyes that give him a permanently startled look, thick dark beard with grey streaks, rumpled dark-navy blazer over a grey knitted sweater, ID badge on a lanyard, white hard hat tucked under his arm, a phone in each hand, always in a hurry",
+   "voice_design": "Hurried Russian man about 50, hoarse loud baritone, speaks fast in bursts, constantly distracted by phone calls, overloaded boss energy, native Russian, comic but not a villain"
+  },
+  "AZIZ": {
+   "name_ru": "Азиз",
+   "anchor": "Aziz, a 45-year-old 'bai' — the senior foreman of Central Asian descent who controls the migrant work crews on the site, well-groomed, slightly heavy build, short neat black hair, clean-shaven, wide charming salesman smile, sly eyes, expensive black puffer jacket over spotless light-grey overalls, gold signet ring, always holds a smartphone, his perfectly clean white hard hat is never on his head",
+   "voice_design": "Smooth Russian-speaking man about 45, velvety mid-low voice, salesman charm, sweet persuasive intonation like a business coach, native fluent Russian with no accent"
+  },
+  "MERT": {
+   "name_ru": "Мерт",
+   "anchor": "Mert, a 40-year-old Turkish construction manager, lean and composed, neat short dark beard, calm attentive brown eyes, navy blue company uniform jacket with a red stripe, white hard hat with a red stripe, silver stopwatch on a cord, perfectly tidy appearance",
+   "voice_design": "Calm composed man about 40, even measured mid voice, polite and precise, speaks Russian fluently with a very light Turkish accent, few words"
+  },
+  "ZHORA": {
+   "name_ru": "Жора",
+   "anchor": "Zhora, a 40-year-old concrete truck driver, chubby, round red face, three-day stubble, shifty eyes, olive flat cap, blue-and-white striped telnyashka shirt under an open faded denim jacket, worn trousers",
+   "voice_design": "Fast-talking Russian man about 40, slightly high nasal voice, nervous chuckles, sly and fidgety, swallows word endings, native colloquial Russian"
+  },
+  "NARR": {
+   "name_ru": "Рассказчица",
+   "anchor": null,
+   "voice_design": "Warm Russian female storyteller, 35 to 45 years old, soft clear voice with a smile, unhurried, cozy fairy-tale narrator for a family animated series, native Russian"
+  }
+ },
+ "locations": {
+  "L1": "wide view at dawn of the misty Obvodny canal embankment in Saint Petersburg, huge 19th-century red brick textile factory with two rows of tall arched windows, some windows broken, crenellated parapet, yellow tower crane in the front yard, green corrugated construction fence, granite canal parapet, pink and peach sky, seagulls",
+  "L2": "interior of a cramped construction site cabin, pine plank walls, a large paper work schedule pinned to the wall covered with red bars, three hard hats on hooks, old wooden table with a steel thermos and an enamel mug, small window showing a red brick factory and a crane, warm practical light",
+  "L3": "interior of a surprisingly luxurious site office trailer of the site chief, leather executive armchair, glossy dark wooden desk with a spotless white hard hat on it, expensive coffee machine, red patterned carpet, framed motivational poster, window with view of a construction site, cool flattering light",
+  "L4": "old weathered wooden plank fence between two construction sites, one board missing leaving a narrow gap, muddy ground with puddles, over the fence a neat modern building in scaffolding and a clean white crane are visible, overcast morning light",
+  "L5": "perfectly organized modern construction site, clean concrete frame building wrapped in blue scaffolding, workers in identical navy uniforms with red stripes and white hard hats, neatly stacked materials under blue covers, white road markings, bright morning light",
+  "L6": "muddy construction yard in front of a red brick factory wall with arched windows, rebar bundles, wooden formwork boards, puddles, two site cabins in the background (one blue, one grey), an old rusty orange concrete mixer truck with a dented drum, overcast daylight",
+  "L7": "interior of an old red brick factory hall at sunset, huge arched windows with warm orange sunlight streaming in, freshly poured grey concrete floor slab with steel rebar mesh, yellow concrete pump hose hanging from above, dust in light beams",
+  "L8": "warm nostalgic memory of a small mining town in southern Russia, golden steppe grass, big dark conical spoil-tip hills on the horizon, mine headframe silhouette, small house with a slate roof and a wooden fence, golden sunset, soft hazy glow, slightly faded film look",
+  "L9": "weathered wooden fence between construction sites at dusk, deep blue-violet sky, red brick factory silhouette with a few warmly lit windows, a metal stepladder behind the fence on the neighbor side",
+  "L10": "dark interior of an old factory roof, massive rusty riveted steel roof truss, flaking rust, skylights with dim blue evening light, dust particles, ominous mood"
+ },
+ "lines": [
+  {
+   "id": "3N1",
+   "speaker": "NARR",
+   "text_v3": "[playful, ironic] Это Матвей. Он на стройке первый день. И первый день у него… так себе.",
+   "phone_filter": false
+  },
+  {
+   "id": "3N2",
+   "speaker": "NARR",
+   "text_v3": "[lively] Задача простая: превратить старую фабрику в школу. К первому сентября. Отставание — всего-то три недели.",
+   "phone_filter": false
+  },
+  {
+   "id": "3N3",
+   "speaker": "NARR",
+   "text_v3": "[ironic, confiding] Бай — это старший над рабочими. Сам лопату последний раз видел… на картинке.",
+   "phone_filter": false
+  },
+  {
+   "id": "3N4",
+   "speaker": "NARR",
+   "text_v3": "[lively] За забором — соседи. У них всё по секундомеру. Даже чай.",
+   "phone_filter": false
+  },
+  {
+   "id": "3N5",
+   "speaker": "NARR",
+   "text_v3": "[playful] Есть простая проверка — конус. Хороший бетон стоит горкой. А плохой…",
+   "phone_filter": false
+  },
+  {
+   "id": "3N6",
+   "speaker": "NARR",
+   "text_v3": "[warmly, amused] Заливали до самого заката. И бригада, кстати, не заболела. Оказалось, ребята и сами любят нормальный бетон.",
+   "phone_filter": false
+  },
+  {
+   "id": "3N7",
+   "speaker": "NARR",
+   "text_v3": "[playful, intriguing] Продолжение следует. Если крыша позволит.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M1",
+   "speaker": "MATVEY",
+   "text_v3": "[deadpan] Жора… А почему он булькает?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M2",
+   "speaker": "MATVEY",
+   "text_v3": "[curious] Уволился?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M3",
+   "speaker": "MATVEY",
+   "text_v3": "[businesslike] А перекрытие почему не залито?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M4",
+   "speaker": "MATVEY",
+   "text_v3": "[suspicious] А по факту?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M5",
+   "speaker": "MATVEY",
+   "text_v3": "[calm] Какие именно?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M6",
+   "speaker": "MATVEY",
+   "text_v3": "[calm] А если нет?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M7",
+   "speaker": "MATVEY",
+   "text_v3": "[cheerfully, dry] Тогда вызову врача. Вместе с трудовой инспекцией.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M8",
+   "speaker": "MATVEY",
+   "text_v3": "[proudly] Зато забор у нас ровный.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M9",
+   "speaker": "MATVEY",
+   "text_v3": "[skeptical] Триста пятьдесят — это марка? Или сколько воды долил?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M10",
+   "speaker": "MATVEY",
+   "text_v3": "[dry] Неделю ни капли.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M11",
+   "speaker": "MATVEY",
+   "text_v3": "[serious] Жора. Тут дети будут в спортзале прыгать.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M12",
+   "speaker": "MATVEY",
+   "text_v3": "[deadpan] Этот не схватится. Его пить можно.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M13",
+   "speaker": "MATVEY",
+   "text_v3": "[calmly, dictating] Пиши: «Привёз воду. С цементом». И распишись.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M14",
+   "speaker": "MATVEY",
+   "text_v3": "[proudly] Залили.",
+   "phone_filter": false
+  },
+  {
+   "id": "3M15",
+   "speaker": "MATVEY",
+   "text_v3": "[alert, quiet] Это что?",
+   "phone_filter": false
+  },
+  {
+   "id": "3M16",
+   "speaker": "MATVEY",
+   "text_v3": "[wary] И?",
+   "phone_filter": false
+  },
+  {
+   "id": "3G1",
+   "speaker": "GRIG",
+   "text_v3": "[grumbling] Ещё один инженер. Прошлый два дня продержался.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G2",
+   "speaker": "GRIG",
+   "text_v3": "[deadpan] Через забор ушёл. Каску до сих пор ищем.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G3",
+   "speaker": "GRIG",
+   "text_v3": "[surprised] Как не залито? По документам — ещё вчера залили!",
+   "phone_filter": false
+  },
+  {
+   "id": "3G4",
+   "speaker": "GRIG",
+   "text_v3": "[deadpan] А по факту там голуби живут.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G5",
+   "speaker": "GRIG",
+   "text_v3": "[deadpan] Конус выпал в осадок.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G6",
+   "speaker": "GRIG",
+   "text_v3": "[contemptuous] У меня чай крепче.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G7",
+   "speaker": "GRIG",
+   "text_v3": "[amazed, voice trembling] Стоит… [sniffs] Тридцать лет на стройке — а как в первый раз.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G8",
+   "speaker": "GRIG",
+   "text_v3": "[gruffly, hiding warmth] Ладно. Приходи завтра. Каску за тобой запишу.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G9",
+   "speaker": "GRIG",
+   "text_v3": "[low, ominous] Ферма. Сто тридцать лет крышу держала.",
+   "phone_filter": false
+  },
+  {
+   "id": "3G10",
+   "speaker": "GRIG",
+   "text_v3": "[deadpan] И, похоже, устала.",
+   "phone_filter": false
+  },
+  {
+   "id": "3A1",
+   "speaker": "AZIZ",
+   "text_v3": "[sweetly, persuasive] Матвей, дорогой! Подпиши накладную. И подружимся!",
+   "phone_filter": true
+  },
+  {
+   "id": "3A2",
+   "speaker": "AZIZ",
+   "text_v3": "[cheerfully, grand salesman] Добро пожаловать, дорогой! Запомни: стройка держится на трёх вещах. Арматура, бетон… и я!",
+   "phone_filter": false
+  },
+  {
+   "id": "3A3",
+   "speaker": "AZIZ",
+   "text_v3": "[lowers voice, sly] Десять процентов с твоей премии — мне. [chuckles] И бригада у тебя будет как шёлковая.",
+   "phone_filter": false
+  },
+  {
+   "id": "3A4",
+   "speaker": "AZIZ",
+   "text_v3": "[sweetly, fake concern] Тогда заболеет. Вся. В один день.",
+   "phone_filter": false
+  },
+  {
+   "id": "3A5",
+   "speaker": "AZIZ",
+   "text_v3": "[into the phone, conspiratorial] Жора? Вези. Тот самый… диетический.",
+   "phone_filter": false
+  },
+  {
+   "id": "3A6",
+   "speaker": "AZIZ",
+   "text_v3": "[irritated] Подписывай, Матвей! Бетон схватывается!",
+   "phone_filter": true
+  },
+  {
+   "id": "3A7",
+   "speaker": "AZIZ",
+   "text_v3": "[yelling, panicked] Жора! Ничего не подписывай! Разворачивайся! Вези нормальный!",
+   "phone_filter": true
+  },
+  {
+   "id": "3Z1",
+   "speaker": "ZHORA",
+   "text_v3": "[shouting proudly] Принимай, начальник! Бетон — свежайший!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z2",
+   "speaker": "ZHORA",
+   "text_v3": "[defensive] Так живой потому что!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z3",
+   "speaker": "ZHORA",
+   "text_v3": "[boasting] Марка — триста пятьдесят!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z4",
+   "speaker": "ZHORA",
+   "text_v3": "[caught, nervous] Это… дождь был!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z5",
+   "speaker": "ZHORA",
+   "text_v3": "[fast, inventing on the go] Локальный! Прямо в барабан!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z6",
+   "speaker": "ZHORA",
+   "text_v3": "[quietly, hopeful] Так они ж лёгкие…",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z7",
+   "speaker": "ZHORA",
+   "text_v3": "[panicking] А мне что делать?! Сливать или пить?!",
+   "phone_filter": false
+  },
+  {
+   "id": "3Z8",
+   "speaker": "ZHORA",
+   "text_v3": "[whispering nervously] А можно печатными буквами? Чтоб почерк не узнали.",
+   "phone_filter": false
+  },
+  {
+   "id": "3B1",
+   "speaker": "BORUZDIN",
+   "text_v3": "[shouting into the phone] Да, заливаем! [sweetly, into another phone] Да-да, уже залили! [hurried] А ты кто? Инженер? Сроки горят!",
+   "phone_filter": false
+  },
+  {
+   "id": "3B2",
+   "speaker": "BORUZDIN",
+   "text_v3": "[panicked] Все! Вон Азиз, наш бай, рабочие через него. [into the phone] Бегу, бегу!",
+   "phone_filter": false
+  },
+  {
+   "id": "3B3",
+   "speaker": "BORUZDIN",
+   "text_v3": "[out of breath, shouting] Матвей! Залили?!",
+   "phone_filter": false
+  },
+  {
+   "id": "3B4",
+   "speaker": "BORUZDIN",
+   "text_v3": "[horrified] Что, по-настоящему?!",
+   "phone_filter": false
+  },
+  {
+   "id": "3B5",
+   "speaker": "BORUZDIN",
+   "text_v3": "[terrified whisper] А завтра… комиссия.",
+   "phone_filter": false
+  },
+  {
+   "id": "3T1",
+   "speaker": "MERT",
+   "text_v3": "[politely, ironic] Доброе утро, сосед. Отстаёте?",
+   "phone_filter": false
+  },
+  {
+   "id": "3T2",
+   "speaker": "MERT",
+   "text_v3": "[politely, deadpan] Это наш забор.",
+   "phone_filter": false
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "duration": 3.92,
+   "lines": [
+    "3Z1"
+   ]
+  },
+  {
+   "id": "S02",
+   "duration": 3.59,
+   "lines": [
+    "3M1"
+   ]
+  },
+  {
+   "id": "S03",
+   "duration": 1.79,
+   "lines": [
+    "3Z2"
+   ]
+  },
+  {
+   "id": "S04",
+   "duration": 4.39,
+   "lines": [
+    "3A1"
+   ]
+  },
+  {
+   "id": "S05",
+   "duration": 6.42,
+   "lines": [
+    "3N1"
+   ]
+  },
+  {
+   "id": "S06",
+   "duration": 1.9,
+   "lines": []
+  },
+  {
+   "id": "S07",
+   "duration": 7.76,
+   "lines": [
+    "3N2"
+   ]
+  },
+  {
+   "id": "S08",
+   "duration": 4.94,
+   "lines": [
+    "3G1",
+    "3M2"
+   ]
+  },
+  {
+   "id": "S09",
+   "duration": 3.13,
+   "lines": [
+    "3G2"
+   ]
+  },
+  {
+   "id": "S10",
+   "duration": 5.91,
+   "lines": [
+    "3M3",
+    "3G3",
+    "3M4"
+   ]
+  },
+  {
+   "id": "S11",
+   "duration": 3.01,
+   "lines": [
+    "3G4"
+   ]
+  },
+  {
+   "id": "S12",
+   "duration": 5.69,
+   "lines": [
+    "3B1"
+   ]
+  },
+  {
+   "id": "S13",
+   "duration": 5.29,
+   "lines": [
+    "3M5",
+    "3B2"
+   ]
+  },
+  {
+   "id": "S14",
+   "duration": 12.66,
+   "lines": [
+    "3N3",
+    "3A2"
+   ]
+  },
+  {
+   "id": "S15",
+   "duration": 5.53,
+   "lines": [
+    "3A3"
+   ]
+  },
+  {
+   "id": "S16",
+   "duration": 1.14,
+   "lines": [
+    "3M6"
+   ]
+  },
+  {
+   "id": "S17",
+   "duration": 3.29,
+   "lines": [
+    "3A4"
+   ]
+  },
+  {
+   "id": "S18",
+   "duration": 3.22,
+   "lines": [
+    "3M7"
+   ]
+  },
+  {
+   "id": "S19",
+   "duration": 4.48,
+   "lines": [
+    "3A5"
+   ]
+  },
+  {
+   "id": "S20",
+   "duration": 4.39,
+   "lines": [
+    "3N4"
+   ]
+  },
+  {
+   "id": "S21",
+   "duration": 2.88,
+   "lines": [
+    "3T1"
+   ]
+  },
+  {
+   "id": "S22",
+   "duration": 2.07,
+   "lines": [
+    "3M8"
+   ]
+  },
+  {
+   "id": "S23",
+   "duration": 2.04,
+   "lines": [
+    "3T2"
+   ]
+  },
+  {
+   "id": "S24",
+   "duration": 1.2,
+   "lines": []
+  },
+  {
+   "id": "S25",
+   "duration": 5.96,
+   "lines": [
+    "3Z3",
+    "3M9"
+   ]
+  },
+  {
+   "id": "S26",
+   "duration": 2.2,
+   "lines": [
+    "3Z4"
+   ]
+  },
+  {
+   "id": "S27",
+   "duration": 1.62,
+   "lines": [
+    "3M10"
+   ]
+  },
+  {
+   "id": "S28",
+   "duration": 2.21,
+   "lines": [
+    "3Z5"
+   ]
+  },
+  {
+   "id": "S29",
+   "duration": 1.3,
+   "lines": []
+  },
+  {
+   "id": "S30",
+   "duration": 5.98,
+   "lines": [
+    "3N5"
+   ]
+  },
+  {
+   "id": "S31",
+   "duration": 2.42,
+   "lines": [
+    "3G5"
+   ]
+  },
+  {
+   "id": "S32",
+   "duration": 2.48,
+   "lines": [
+    "3G6"
+   ]
+  },
+  {
+   "id": "S33",
+   "duration": 2.82,
+   "lines": [
+    "3M11"
+   ]
+  },
+  {
+   "id": "S34",
+   "duration": 1.93,
+   "lines": [
+    "3Z6"
+   ]
+  },
+  {
+   "id": "S35",
+   "duration": 1.0,
+   "lines": []
+  },
+  {
+   "id": "S36",
+   "duration": 2.78,
+   "lines": [
+    "3A6"
+   ]
+  },
+  {
+   "id": "S37",
+   "duration": 2.51,
+   "lines": [
+    "3M12"
+   ]
+  },
+  {
+   "id": "S38",
+   "duration": 2.37,
+   "lines": [
+    "3Z7"
+   ]
+  },
+  {
+   "id": "S39",
+   "duration": 3.76,
+   "lines": [
+    "3M13"
+   ]
+  },
+  {
+   "id": "S40",
+   "duration": 3.77,
+   "lines": [
+    "3Z8"
+   ]
+  },
+  {
+   "id": "S41",
+   "duration": 4.65,
+   "lines": [
+    "3A7"
+   ]
+  },
+  {
+   "id": "S42",
+   "duration": 2.1,
+   "lines": []
+  },
+  {
+   "id": "S43",
+   "duration": 1.9,
+   "lines": []
+  },
+  {
+   "id": "S44",
+   "duration": 4.84,
+   "lines": [
+    "3G7"
+   ]
+  },
+  {
+   "id": "S45",
+   "duration": 6.89,
+   "lines": [
+    "3N6"
+   ]
+  },
+  {
+   "id": "S46",
+   "duration": 3.42,
+   "lines": [
+    "3G8"
+   ]
+  },
+  {
+   "id": "S47",
+   "duration": 2.72,
+   "lines": [
+    "3B3",
+    "3M14"
+   ]
+  },
+  {
+   "id": "S48",
+   "duration": 2.55,
+   "lines": [
+    "3B4"
+   ]
+  },
+  {
+   "id": "S49",
+   "duration": 6.09,
+   "lines": [
+    "3M15",
+    "3G9",
+    "3M16"
+   ]
+  },
+  {
+   "id": "S50",
+   "duration": 1.76,
+   "lines": [
+    "3G10"
+   ]
+  },
+  {
+   "id": "S51",
+   "duration": 4.6,
+   "lines": [
+    "3B5"
+   ]
+  },
+  {
+   "id": "S52",
+   "duration": 4.68,
+   "lines": [
+    "3N7"
+   ]
+  }
+ ]
+}

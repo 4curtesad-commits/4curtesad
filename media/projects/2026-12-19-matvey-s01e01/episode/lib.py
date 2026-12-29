@@ -237,6 +237,8 @@ def mcu_states(name):
         mix = ca * (1 - mask * k) + oa * (mask * k)
         mix[..., 3] = ca[..., 3]
         out.append(Image.fromarray(np.clip(mix, 0, 255).astype(np.uint8), "RGBA"))
+    if name == "boruzdin":  # his whole beard moves: a half blend shows a double mouth
+        out[1] = out[2]
     return out
 
 
