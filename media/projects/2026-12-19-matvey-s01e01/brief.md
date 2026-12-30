@@ -77,3 +77,7 @@ python3 render.py final               # ../final.mp4
 - Wording: never «красный график»; say «отставание», «срыв сроков», «сроки горят».
 - Rebuild: `split_lines.py`, `split_lines_v2.py`, `split_lines_v3.py`, then `render.py video | audio | final`.
 - New art: emotion variants `mcu_{zhora_panic,aziz_angry,grig_moved,matvey_skept}`, `mcu_boruzdin_open`; font Russo One (OFL).
+
+### 2026-12-30: vertical parts
+- `episode/shots_v.py` + `episode/render_v.py`: 1080x1920 re-staging of the v3 cut in 3 parts (S01–S13, S14–S32, S33–S52), word-by-word captions, audio taken from `final.mp4`.
+- Rebuild: `render_v.py video`, then `render_v.py parts` → `shorts/`. Posting texts: `shorts/README.md`.
